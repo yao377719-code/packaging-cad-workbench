@@ -1,0 +1,45 @@
+# 依赖、构建和本地工具缓存
+node_modules/
+/dist/
+coverage/
+.vite/
+.wrangler/
+*.tsbuildinfo
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
+
+# 本地样本、原件、截图和验收输出
+/samples/
+/fixtures-private/
+/screenshots/
+/reports/
+/test-results/
+/playwright-report/
+/tmp/
+/interface-collection/
+/liner-generator/
+/内衬-80x80x100/
+/项目交接.md
+/验收报告.md
+*.[dD][xX][fF]
+*.[dD][wW][gG]
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[wW][eE][bB][pP]
+*.zip
+*.log
+
+# 本地配置和凭据
+.env
+.env.*
+.envrc
+.dev.vars
+.dev.vars.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
